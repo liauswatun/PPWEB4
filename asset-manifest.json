@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/PPWEB4/static/css/main.88d9219e.css",
+    "main.js": "/PPWEB4/static/js/main.e97e08e9.js",
+    "static/js/453.ba130f3e.chunk.js": "/PPWEB4/static/js/453.ba130f3e.chunk.js",
+    "index.html": "/PPWEB4/index.html",
+    "main.88d9219e.css.map": "/PPWEB4/static/css/main.88d9219e.css.map",
+    "main.e97e08e9.js.map": "/PPWEB4/static/js/main.e97e08e9.js.map",
+    "453.ba130f3e.chunk.js.map": "/PPWEB4/static/js/453.ba130f3e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88d9219e.css",
+    "static/js/main.e97e08e9.js"
+  ]
+}
